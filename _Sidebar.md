@@ -6,5 +6,5 @@
 
 
 #### Sprints and Milestone
-[Milestone-1](Milestone-1)
+* [Milestone-1](Milestone-1)
 
