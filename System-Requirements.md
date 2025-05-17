@@ -18,6 +18,9 @@
 * FR5: The system shall show the students written answers (i.e., the 3 things liked the most and 3 least liked in the course)
   * US8: As a user, I want to have the “most liked things” answers visually separated from the “most disliked things” answers, so that I can quickly get an understanding of the different stances of students.
 
+* FR6: The system shall provide an initial navigation entry point
+  * US9: As a user, I want to land on a clear homepage, so that I understand what the site offers and can easily navigate to what I need.
+
 ## Medium Priority
 * FR6: The system shall summarize the key points from the written answers 
 * FR7: The system shall link the answers together (individual basis) 
